@@ -1,0 +1,57 @@
+{
+ "shared_label_space": {
+  "0": "background",
+  "1": "LV cavity",
+  "2": "LV myocardium",
+  "3": "left atrium"
+ },
+ "camus": {
+  "raw_to_shared": {
+   "0": 0,
+   "1": 1,
+   "2": 2,
+   "3": 3
+  },
+  "raw_meaning": {
+   "0": "background",
+   "1": "LV endocardium (cavity)",
+   "2": "LV epicardium ring (myocardium)",
+   "3": "left atrium"
+  },
+  "annotated": [
+   1,
+   2,
+   3
+  ]
+ },
+ "cardiacnet": {
+  "raw_to_shared": {
+   "0": 0,
+   "1": 0,
+   "2": 0,
+   "3": 3,
+   "4": 1
+  },
+  "raw_meaning": {
+   "0": "background",
+   "1": "right ventricle (not used)",
+   "2": "right atrium (not used)",
+   "3": "left atrium",
+   "4": "left ventricle"
+  },
+  "annotated": [
+   1,
+   3
+  ],
+  "orientation": "images stored apex-down; flipped vertically",
+  "note": "label meanings confirmed by the dataset authors"
+ },
+ "echonet": {
+  "source": "VolumeTracings.csv polygons rasterised to LV masks",
+  "annotated": [
+   1
+  ]
+ },
+ "image_size": 256,
+ "split_seed": 2026
+}

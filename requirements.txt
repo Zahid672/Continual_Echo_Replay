@@ -1,0 +1,9 @@
+torch>=2.0
+numpy
+scipy
+opencv-python
+SimpleITK
+scikit-image
+matplotlib
+Pillow
+pandas

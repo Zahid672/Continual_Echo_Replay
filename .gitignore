@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+.vscode/
+.idea/
+
+# Datasets (not redistributed; see README)
+database_nifti/
+database_split/
+CardiacNet/
+EchoNet-Dynamic/
+*.nii
+*.nii.gz
+*.avi
+
+# Caches, runs, checkpoints and generated outputs
+cl_cache/
+cl_check/
+cl_runs/
+cl_runs_backup/
+cl_selftest/
+fig2_panels/
+figures_revised/
+*.npz
+*.pt
+*.pth
+*.ckpt
+
+# Generated analysis outputs (scripts are tracked)
+analysis/*.json
+analysis/*.csv
+analysis/*.tex
+
+# OS
+.DS_Store
+Thumbs.db
